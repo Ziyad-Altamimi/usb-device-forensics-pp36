@@ -71,3 +71,6 @@ credentials.*
 *.bak
 *.log
 *.cache
+
+.claude/
+.obsidian/

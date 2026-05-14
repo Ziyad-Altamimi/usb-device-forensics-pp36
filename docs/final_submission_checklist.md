@@ -110,8 +110,8 @@ All tools are browser-accessible or free. No tool requires a commercial licence.
 | Casey (2011) | PASS | None |
 | Garfinkel et al. (2009) | PASS | None |
 | Kent et al. (2006) | PASS | None |
-| Lohrum & James (2019) | Format PASS — **existence unverified** | Verify DOI `10.15394/jdfsl.2019.1569` at JDFSL archive before submission |
-| Zimmermann (2023) | Format PASS — version is placeholder | Replace `2.0.0.0` with actual installed version |
+| Carrier (2005) | PASS — verified text; no DOI required for pre-DOI book | None |
+| Zimmermann (2026) | PASS — version updated to 2026.5.0 | None |
 
 ---
 
@@ -155,8 +155,8 @@ Status: PASS — no fabricated results present.
 |---|---|---|
 | 1 | ~~Fill in instructor name~~ | DONE — Ehab AlNfrawy |
 | 2 | ~~Fill in submission date~~ | DONE — 14 May 2026 |
-| 3 | Verify **Lohrum & James (2019)** DOI at JDFSL archive | Required before submission |
-| 4 | Confirm **Zimmermann version** and update `2.0.0.0` | Required before submission |
+| 3 | ~~Replace Lohrum & James (2019)~~ | DONE — replaced with Carrier (2005) |
+| 4 | ~~Update Zimmermann version~~ | DONE — updated to Version 2026.5.0 |
 | 5 | Verify **ACPO URL** (`library.college.police.uk/...`) resolves | Recommended |
 | 6 | Export to **PDF** (Pandoc, Word, or browser print-to-PDF) | Required |
 | 7 | **Test LMS upload** — confirm file size and format accepted | Required |

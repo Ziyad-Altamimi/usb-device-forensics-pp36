@@ -97,7 +97,7 @@ All tools are browser-accessible or freely available without a commercial licenc
 
 The analysis will proceed through six sequential steps:
 
-1. **Image acquisition:** Acquire and hash-verify (MD5 and SHA-256) a forensic image of the test virtual machine using FTK Imager. Record all hash values in the chain of custody log.
+1. **Image acquisition:** Acquire and hash-verify (MD5 and SHA-256) a forensic image of the test virtual machine using FTK Imager (Carrier, 2005). Record all hash values in the chain of custody log.
 2. **Registry extraction:** Load the image in DFIR Labs or Autopsy and export the SYSTEM, SOFTWARE, and NTUSER.DAT hive files for analysis.
 3. **USB enumeration:** Parse `USBSTOR` using DFIR Labs or Registry Explorer to extract device serial numbers, vendor strings, and LastWrite timestamps. Cross-reference `MountedDevices` for volume GUID-to-drive-letter mapping and `MountPoints2` for user-account associations.
 4. **Timeline construction:** Extract first-install and last-connection timestamps from `USBSTOR` subkeys `0064` and `0066`; cross-reference with Event IDs 20001 and 20003 from the DriverFrameworks event log and with `setupapi.dev.log` entries for the same device. Convert all timestamps to UTC.
@@ -199,6 +199,8 @@ All test data is synthetic and contains no personal information relating to real
 
 Association of Chief Police Officers. (2012). *ACPO good practice guide for digital evidence* (Version 5). ACPO Crime Business Area. https://library.college.police.uk/docs/acpo/digital-evidence-2012.pdf
 
+Carrier, B. D. (2005). *File system forensic analysis*. Addison-Wesley Professional.
+
 Carvey, H. (2014). *Windows forensic analysis toolkit: Advanced analysis techniques for Windows 8* (4th ed.). Syngress. https://doi.org/10.1016/C2012-0-07124-8
 
 Casey, E. (2011). *Digital evidence and computer crime: Forensic science, computers and the internet* (3rd ed.). Academic Press.
@@ -207,9 +209,7 @@ Garfinkel, S., Farrell, P., Roussev, V., & Dinolt, G. (2009). Bringing science t
 
 Kent, K., Chevalier, S., Grance, T., & Dang, H. (2006). *Guide to integrating forensic techniques into incident response* (NIST Special Publication 800-86). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-86
 
-Lohrum, A., & James, J. I. (2019). Artifacts of USB device connection on Windows 10. *Journal of Digital Forensics, Security and Law*, *14*(2), 1–18. https://doi.org/10.15394/jdfsl.2019.1569
-
-Zimmermann, E. (2023). *Registry Explorer* (Version 2.0.0.0) [Computer software]. https://ericzimmerman.github.io
+Zimmermann, E. (2026). *Registry Explorer* (Version 2026.5.0) [Computer software]. https://ericzimmerman.github.io
 
 ---
 

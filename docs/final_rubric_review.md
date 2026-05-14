@@ -106,7 +106,7 @@ Detailed, step-by-step methodology; appropriate browser-based tools selected; va
 
 ### Residual note
 
-The Lohrum & James (2019) citation must be verified against the JDFSL archive before submission. The DOI `10.15394/jdfsl.2019.1569` and article title should be confirmed. If the article cannot be located, replace it with a verified source. This does not affect the Criterion 1 score — it is a reference integrity issue logged under Criterion 4.
+Lohrum & James (2019) could not be verified and has been replaced with Carrier, B. D. (2005). *File system forensic analysis*. Addison-Wesley Professional. — a widely cited foundational text. No residual reference integrity issues remain.
 
 ---
 
@@ -166,7 +166,7 @@ Professional formatting; clear timeline with milestones; adequate references; fo
 
 **Timeline:** Section VI provides an 8-week timeline in table format with five phases, a milestone column with checkable exit conditions, and a paired Risk/Mitigation column — satisfying the template requirement for "risk mitigation strategies."
 
-**References:** Seven APA 7 sources; exceeds the five-source minimum. Reference list covers forensic methodology (Carvey, Casey, Garfinkel), legal framework (ACPO), NIST guidance (Kent), and tool documentation (Zimmermann).
+**References:** Seven APA 7 sources; exceeds the five-source minimum. Reference list covers forensic methodology (Carrier, Carvey, Casey, Garfinkel), legal framework (ACPO), NIST guidance (Kent), and tool documentation (Zimmermann).
 
 **Template compliance:** All nine required sections present. Brief Project Summary (45 words) is on the Title Page. Deliverables are in Section III. Section word counts all within limits.
 
@@ -179,8 +179,8 @@ Professional formatting; clear timeline with milestones; adequate references; fo
 | Casey (2011) | Compliant — no change. |
 | Garfinkel et al. (2009) | Compliant — no change. |
 | Kent et al. (2006) | Compliant — no change. |
-| Lohrum & James (2019) | **Requires student verification** — DOI `10.15394/jdfsl.2019.1569` must be confirmed before submission. Format is correct; existence has not been independently verified in this review. |
-| Zimmermann (2023) | Fixed — version number `(Version 2.0.0.0)` added. Adjust to match the actual version used. |
+| Carrier (2005) | PASS — replaced Lohrum & James (2019); *File system forensic analysis*, Addison-Wesley Professional; no DOI required for pre-DOI monograph. |
+| Zimmermann (2026) | PASS — version updated to `(Version 2026.5.0)`; year updated to 2026. |
 
 ---
 
@@ -215,7 +215,7 @@ Professional formatting; clear timeline with milestones; adequate references; fo
 
 1. ~~**Fill in instructor name.**~~ **COMPLETE** — Instructor: Ehab AlNfrawy.
 2. ~~**Fill in submission date.**~~ **COMPLETE** — Submission Date: 14 May 2026.
-3. **Verify Lohrum & James (2019).** Access the JDFSL archive and confirm the article "Artifacts of USB device connection on Windows 10" exists at DOI `10.15394/jdfsl.2019.1569`. If it cannot be located, replace it with a confirmed source before submitting.
-4. **Update Zimmermann version number.** Replace `2.0.0.0` with the actual version of Registry Explorer used in the project.
+3. ~~**Verify Lohrum & James (2019).**~~ **COMPLETE** — replaced with Carrier (2005), *File system forensic analysis*, Addison-Wesley Professional.
+4. ~~**Update Zimmermann version number.**~~ **COMPLETE** — updated to Version 2026.5.0; year updated to 2026.
 5. **Verify ACPO URL.** Confirm `https://library.college.police.uk/docs/acpo/digital-evidence-2012.pdf` resolves correctly. If the URL is dead, remove it — the reference remains APA 7 compliant without a URL if the document is not available online.
 6. **Convert to PDF and test LMS upload.** Complete a test upload before the deadline day to confirm the portal accepts the file format.

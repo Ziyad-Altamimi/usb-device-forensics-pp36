@@ -1,0 +1,73 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# ── Tool output (generated files — do not commit) ───────────────────────────
+usb_artifact_report.json
+*_report.json
+
+# ── Forensic evidence — NEVER commit real evidence to a repository ───────────
+*.E01
+*.E02
+*.dd
+*.img
+*.raw
+*.001
+*.dmg
+*.vmdk
+*.vhd
+*.evtx
+*.hive
+*.ntfs
+
+# ── Windows registry hive exports — do not commit ───────────────────────────
+*.reg
+SYSTEM
+SOFTWARE
+SAM
+SECURITY
+NTUSER.DAT
+UsrClass.dat
+
+# ── Windows OS files ─────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── macOS files ──────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverrides
+._*
+
+# ── Editor and IDE files ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# ── Sensitive data ────────────────────────────────────────────────────────────
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env.*
+secrets.*
+credentials.*
+
+# ── Temporary files ───────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.log
+*.cache

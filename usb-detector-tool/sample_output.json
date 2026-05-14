@@ -1,0 +1,94 @@
+{
+  "_synthetic_data_notice": "SYNTHETIC SAMPLE DATA — This file contains entirely fictional device data generated for demonstration purposes. It does not represent real forensic evidence and must not be used in any investigative, legal, or evidentiary proceeding. All device names, vendor IDs, product IDs, serial numbers, and volume labels are fabricated.",
+  "tool_metadata": {
+    "name": "usb_detector.py",
+    "version": "2.0.0",
+    "purpose": "Detect currently connected USB devices and mounted removable drives for documentation purposes.",
+    "disclaimer": "This tool is a supporting documentation utility only. It is NOT a forensic-grade acquisition tool and does NOT replace offline registry hive analysis, Windows Event Log examination, or validated forensic acquisition workflows. Output from this tool must NOT be cited as primary forensic evidence in any legal, administrative, or investigative proceeding.",
+    "detection_timestamp_utc": "2025-04-14T09:22:11.847304+00:00",
+    "platform": "Windows",
+    "python_version": "3.12.2 (main, Feb  6 2024, 20:19:44) [synthetic sample]",
+    "psutil_available": true,
+    "winreg_available": true
+  },
+  "detected_devices": [
+    {
+      "device_name": "SanDisk Ultra USB 3.0",
+      "vendor_id": "0781",
+      "product_id": "5583",
+      "serial_number": "4C530001231222117090",
+      "serial_number_type": "manufacturer-supplied",
+      "device_description": "USB Mass Storage Device",
+      "manufacturer": "SanDisk",
+      "hardware_id": "USBSTOR\\DiskSanDisk_Ultra_USB_3.0____1.00",
+      "source": "winreg:Enum\\USBSTOR + Enum\\USB",
+      "detection_timestamp_utc": "2025-04-14T09:22:11.847304+00:00",
+      "mount_point": "E:\\",
+      "drive_letter": "E:",
+      "filesystem": "exFAT",
+      "volume_label": "SANDISK32",
+      "notes": []
+    },
+    {
+      "device_name": "Kingston DataTraveler 100 G3",
+      "vendor_id": "0951",
+      "product_id": "1666",
+      "serial_number": "&&&&2A7F1C3B0000",
+      "serial_number_type": "windows-generated",
+      "device_description": "USB Mass Storage Device",
+      "manufacturer": "Kingston Technology",
+      "hardware_id": "USBSTOR\\DiskKingston_DataTraveler_100_G3_1.00",
+      "source": "winreg:Enum\\USBSTOR + Enum\\USB",
+      "detection_timestamp_utc": "2025-04-14T09:22:11.847304+00:00",
+      "mount_point": null,
+      "drive_letter": null,
+      "filesystem": null,
+      "volume_label": null,
+      "notes": [
+        "serial_number_type is windows-generated: this ID was assigned by Windows because the device did not supply a manufacturer serial number. It cannot reliably track this physical device across different systems.",
+        "No removable drive could be matched to this device entry. The device may have been connected without mounting a volume, or the drive letter association could not be determined from available information."
+      ]
+    },
+    {
+      "device_name": "Generic USB Hub",
+      "vendor_id": "05E3",
+      "product_id": "0608",
+      "serial_number": null,
+      "serial_number_type": null,
+      "device_description": "USB Root Hub (USB 3.0)",
+      "manufacturer": "Genesys Logic",
+      "hardware_id": null,
+      "source": "winreg:Enum\\USB",
+      "detection_timestamp_utc": "2025-04-14T09:22:11.847304+00:00",
+      "mount_point": null,
+      "drive_letter": null,
+      "filesystem": null,
+      "volume_label": null,
+      "notes": [
+        "Device is a USB hub, not a storage device. No USBSTOR entry was found for this device.",
+        "No serial number was available for this device class."
+      ]
+    }
+  ],
+  "mounted_removable_drives": [
+    {
+      "mount_point": "E:\\",
+      "drive_letter": "E:",
+      "filesystem": "exFAT",
+      "volume_label": "SANDISK32",
+      "device": null,
+      "total_bytes": 31457280000,
+      "source": "psutil"
+    }
+  ],
+  "errors": [
+    "winreg: Could not open HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_05E3&PID_0608\\5&2A1B3C4D&0&3 — Access is denied. Some device fields may be incomplete."
+  ],
+  "summary": {
+    "total_devices_detected": 3,
+    "devices_with_vendor_id": 3,
+    "mounted_removable_drives": 1,
+    "drives_with_filesystem_identified": 1,
+    "errors_recorded": 1
+  }
+}
